@@ -32,7 +32,7 @@ Use two phones or two paper setlists. Both start with Sunrise playing and Echo n
 
 ### Proposed offline cue
 
-While disconnected, phone B labels Echo as the last known next song.
+Offline performer should not notice any difference.
 
 ### Pass criteria
 
